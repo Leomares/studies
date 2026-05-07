@@ -1,3 +1,7 @@
-**/dataset
-**/outputs
+.vscode/
+
 **/.venv
+**/__pycache__
+
+**/datasets
+**/outputs
